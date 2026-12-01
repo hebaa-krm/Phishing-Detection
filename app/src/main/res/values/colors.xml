@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Palette PhishGuard -->
+    <color name="pd_fond">#F2F5FB</color>
+    <color name="pd_principal">#1F3A93</color>
+    <color name="pd_principal_fonce">#0B1B4D</color>
+    <color name="pd_accent">#19C3B1</color>
+    <color name="pd_texte">#16203A</color>
+    <color name="pd_texte_secondaire">#5B6475</color>
+    <color name="pd_carte_bord">#E1E6F0</color>
+    <color name="pd_icone_fond">#E6ECFB</color>
+    <color name="pd_danger">#B00020</color>
+    <color name="pd_ok">#1B7F3B</color>
+    <color name="pd_alerte">#B26A00</color>
+    <color name="pd_erreur_clair">#FFC2C2</color>
+    <color name="pd_blanc_70">#B3FFFFFF</color>
+    <color name="pd_blanc_55">#8CFFFFFF</color>
+</resources>
