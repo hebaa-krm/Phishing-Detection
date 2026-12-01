@@ -1,0 +1,6 @@
+groupes,nb_variables,cv_recall_phishing,accuracy,precision_phishing,recall_phishing,f1_phishing
+A : URL,8,0.8139,0.7424,0.7133,0.8376,0.7704
+A+B : + DNS/SSL/redirect,11,0.8879,0.883,0.9239,0.8426,0.8814
+A+B+C : + WHOIS,14,0.9061,0.883,0.9073,0.8613,0.8837
+A+B+C+D : + HTML,24,0.9446,0.9511,0.9636,0.9408,0.9521
+A+B+C+D+E : 30 variables,30,0.9547,0.9668,0.9809,0.9543,0.9674

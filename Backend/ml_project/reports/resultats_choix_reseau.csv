@@ -1,0 +1,6 @@
+jeu_de_variables,cv_f1_phishing,accuracy,precision_phishing,recall_phishing,f1_phishing
+A seul (8),0.7728,0.7424,0.7133,0.8376,0.7704
+A + dnsrecord (9),0.767,0.745,0.7255,0.8139,0.7671
+A + dnsrecord + redirect (10),0.7653,0.7432,0.72,0.8223,0.7678
+A + dnsrecord + sslfinal_state (10),0.9077,0.8882,0.9263,0.8511,0.8871
+"A + les 3 (11, modèle actuel)",0.9069,0.883,0.9239,0.8426,0.8814

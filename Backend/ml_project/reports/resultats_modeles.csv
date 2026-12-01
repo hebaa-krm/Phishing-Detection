@@ -1,0 +1,11 @@
+jeu_de_variables,modele,cv_recall_phishing,accuracy,precision_phishing,recall_phishing,f1_phishing
+30 variables,Decision Tree,0.9306,0.9467,0.9553,0.9408,0.948
+30 variables,Random Forest,0.9552,0.9686,0.9809,0.9577,0.9692
+30 variables,Logistic Regression,0.9294,0.9214,0.9402,0.9052,0.9224
+30 variables,KNN,0.9349,0.9293,0.9194,0.9459,0.9324
+30 variables,SVM,0.9349,0.9371,0.9529,0.9239,0.9381
+8 variables URL,Decision Tree,0.8274,0.7406,0.7106,0.8393,0.7696
+8 variables URL,Random Forest,0.8139,0.7424,0.7133,0.8376,0.7704
+8 variables URL,Logistic Regression,0.8084,0.7188,0.7016,0.7919,0.744
+8 variables URL,KNN,0.7018,0.6978,0.7307,0.6565,0.6916
+8 variables URL,SVM,0.827,0.7389,0.7135,0.8257,0.7655

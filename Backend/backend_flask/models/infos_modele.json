@@ -1,0 +1,40 @@
+{
+  "modele": "Random Forest",
+  "variables_dans_l_ordre": [
+    "having_ip_address",
+    "url_length",
+    "shortining_service",
+    "having_at_symbol",
+    "double_slash_redirecting",
+    "prefix_suffix",
+    "having_sub_domain",
+    "https_token",
+    "sslfinal_state"
+  ],
+  "cible": "result",
+  "encodage_cible": {
+    "-1": "phishing",
+    "1": "legitime"
+  },
+  "ordre_des_classes_predict_proba": [
+    -1,
+    1
+  ],
+  "metriques_test": {
+    "accuracy": 0.8873,
+    "precision_phishing": 0.9231,
+    "recall_phishing": 0.8528,
+    "f1_phishing": 0.8865
+  },
+  "validation_croisee": {
+    "recall_phishing": 0.8921,
+    "precision_phishing": 0.9247,
+    "f1_phishing": 0.9081
+  },
+  "versions": {
+    "python": "3.14.3",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.1",
+    "joblib": "1.6.0"
+  }
+}
